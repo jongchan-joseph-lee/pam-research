@@ -23,6 +23,9 @@ def test_metadata_matches_review_paper_table2(synth):
     assert m.n_channels == 400 and m.n_samples == 4000
     assert m.start_time == datetime(2021, 11, 4, 2, 0, 2, tzinfo=UTC)
     assert m.start_dist == pytest.approx(10000 * 2.0419)
+    # bound uses the farthest channel (start + span), not the recorded span alone
+    far = (10000 + 400) * 2.0419
+    assert m.max_pulse_rate == pytest.approx(299_792_458.0 / 1.4682 / (2 * far))
 
 
 def test_strain_scale_factor():

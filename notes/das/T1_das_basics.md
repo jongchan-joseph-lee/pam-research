@@ -126,7 +126,7 @@ $\rho=1025$ kg/m³, $c=1500$ m/s, $\theta=90°$(축 방향)에서 **1 Pa → 4.3
 | $n_h$ | channels(채널 수) | | 32,600 |
 | $T_p$, $L_p$ | pulse width/length(펄스 폭/길이) | $L_p=T_pc_n$ (논문 표기) | 250 ns, 51.08 m |
 | $L_g$ | gauge length(게이지 길이) | 보통 $L_g\approx L_p$ | 51.05 m $=25L_h$ |
-| $f_r$ | pulse repetition freq.(펄스 반복 주파수) | $f_r\le c_n/(2L_f)$ | 1 kHz (파일명 P1kHz) |
+| $f_r$ | pulse repetition freq.(펄스 반복 주파수) | $f_r\le c_n/(2L_f)$, $L_f$는 섬유 끝까지 | 1 kHz (파일명 P1kHz) |
 | $f_s$ | output rate(출력 샘플링) | $f_r$를 decimation | 200 Hz |
 | $n_t$, $T_{rec}$ | samples, duration | $n_t/f_s$ | 12,000, 60 s |
 

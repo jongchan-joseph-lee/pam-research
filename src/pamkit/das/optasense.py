@@ -58,8 +58,9 @@ class DasMeta:
 
     @property
     def max_pulse_rate(self) -> float:
-        """Upper bound on the pulse repetition rate, f_r <= c_n / (2 L_f)."""
-        return self.light_speed_in_fibre / (2 * self.fibre_length)
+        """Upper bound on the pulse repetition rate, f_r <= c_n / (2 L), where L is the
+        distance from the interrogator to the farthest recorded channel."""
+        return self.light_speed_in_fibre / (2 * (self.start_dist + self.fibre_length))
 
     @property
     def strain_per_count(self) -> float:
