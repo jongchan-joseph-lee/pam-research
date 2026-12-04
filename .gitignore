@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data and outputs never go into git (they live in Google Drive / local cache)
+data/
+cache/
+outputs/
+mlruns/
+*.wav
+*.flac
+*.mp3
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.zarr/
+*.pt
+*.ckpt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
