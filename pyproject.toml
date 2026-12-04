@@ -12,8 +12,8 @@ dependencies = [
   "librosa>=0.10",
   "matplotlib>=3.9",
   "plotly>=5.24",
-  "torch>=2.8",
-  "torchvision>=0.23",
+  "torch>=2.15",
+  "torchvision>=0.29",
 ]
 
 [dependency-groups]
@@ -24,19 +24,8 @@ dev = [
   "ipykernel>=6.29",
 ]
 
-# CUDA wheels on Linux (WSL2) and Windows; PyPI wheels (with MPS) on macOS.
-[tool.uv.sources]
-torch = [
-  { index = "pytorch-cu128", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
-]
-torchvision = [
-  { index = "pytorch-cu128", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
-]
-
-[[tool.uv.index]]
-name = "pytorch-cu128"
-url = "https://download.pytorch.org/whl/cu128"
-explicit = true
+# torch comes from PyPI on every platform: Linux x86_64 wheels bundle CUDA (13.x for torch 2.15,
+# needs NVIDIA driver with CUDA >= 13.x), macOS wheels include MPS. One version on both machines.
 
 [build-system]
 requires = ["hatchling"]
