@@ -12,6 +12,7 @@ dependencies = [
   "librosa>=0.10",
   "matplotlib>=3.9",
   "plotly>=5.24",
+  "h5py>=3.12",
   "torch>=2.15",
   "torchvision>=0.29",
 ]
@@ -22,6 +23,8 @@ dev = [
   "ruff>=0.8",
   "nbstripout>=0.8",
   "ipykernel>=6.29",
+  "pytest>=8.3",
+  "nbclient>=0.10",
 ]
 
 # torch comes from PyPI on every platform: Linux x86_64 wheels bundle CUDA (13.x for torch 2.15,
@@ -40,3 +43,6 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "NPY"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
